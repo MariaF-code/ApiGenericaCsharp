@@ -30,3 +30,4 @@ C:\Users\USUARIO\Downloads\Proyectos_diseno\ApiGenericaCsharp\obj\Debug\net9.0\r
 C:\Users\USUARIO\Downloads\Proyectos_diseno\ApiGenericaCsharp\obj\Debug\net9.0\ApiGenericaCsharp.pdb
 C:\Users\USUARIO\Downloads\Proyectos_diseno\ApiGenericaCsharp\obj\Debug\net9.0\ApiGenericaCsharp.genruntimeconfig.cache
 C:\Users\USUARIO\Downloads\Proyectos_diseno\ApiGenericaCsharp\obj\Debug\net9.0\ref\ApiGenericaCsharp.dll
+C:\Users\USUARIO\Downloads\Proyectos_diseno\ApiGenericaCsharp\obj\Debug\net9.0\ApiGenericaCsharp.sourcelink.json
